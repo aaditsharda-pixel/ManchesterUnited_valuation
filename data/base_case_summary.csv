@@ -1,0 +1,2 @@
+team,n_sims,mean_points,p5_points,p95_points,mean_position,p_relegated,p_bottom,p_ucl_top4,p_ucl_top5,p_europe_top7,p_top_half
+Manchester United,400000,39.6371725,30.0,50.0,15.628925,0.2369375,0.04387,6.75e-05,0.000295,0.0026025,0.02897

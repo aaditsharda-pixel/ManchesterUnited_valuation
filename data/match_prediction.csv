@@ -1,0 +1,2 @@
+fixture,kickoff,lambda_home,lambda_away,p_home_win,p_draw,p_away_win,expected_points
+Manchester United v Nottingham Forest,"16:30 GMT, 27 December 2026, Old Trafford",1.6371508664777263,1.3331837531350226,0.4462375398092304,0.24132519106177225,0.3124358180074561,1.5800378104894635
